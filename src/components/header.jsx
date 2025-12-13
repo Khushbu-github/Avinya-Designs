@@ -27,17 +27,10 @@ const AvinyaNavbar = ({ currentPage, setCurrentPage }) => {
           {/* Logo - Left */}
           <button
             onClick={() => handleNavClick('home')}
-            className="flex-shrink-0"
+            className="flex-shrink-0 bg-white rounded-lg shadow-md px-4 py-2 hover:shadow-lg transition-shadow duration-300"
           >
-            <img src={logo} alt="Avinya Designs Logo" className="h-12 w-auto" />
+            <img src={logo} alt="Avinya Designs Logo" className="h-16 w-auto" />
           </button>
-
-          {/* Center - Brand Name */}
-              {/* Center - Brand Name */}
-          <div className="hidden lg:flex flex-col justify-center flex-1 items-center">
-            <span className="text-[#D29632] text-2xl xl:text-3xl font-serif tracking-wider leading-tight">AVINYA</span>
-            <span className="text-[#64A064] text-sm font-sans tracking-widest -mt-1">DESIGNS</span>
-          </div>
 
           {/* Desktop Navigation - Right */}
           <div className="hidden lg:flex items-center space-x-8 ml-auto">
