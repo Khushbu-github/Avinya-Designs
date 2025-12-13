@@ -63,13 +63,103 @@ import G58 from '../assets/G58.jpg';
 import G59 from '../assets/G59.jpg';
 import G60 from '../assets/G60.jpg';
 import G61 from '../assets/G61.jpg';
+import G62 from '../assets/G62.jpg';
+import G63 from '../assets/G63.jpg';
+import G64 from '../assets/G64.jpg';
+import G65 from '../assets/G65.jpg';
+import G66 from '../assets/G66.jpg';
+import G67 from '../assets/G67.jpg';
+import G68 from '../assets/G68.jpg';
+import G69 from '../assets/G69.jpg';
+import G70 from '../assets/G70.jpg';
+import G71 from '../assets/G71.jpg';
+import G72 from '../assets/G72.jpg';
+import G73 from '../assets/G73.jpg';
+import G74 from '../assets/G74.jpg';
+import G75 from '../assets/G75.jpg';
+import G76 from '../assets/G76.jpg';
+import G77 from '../assets/G77.jpg';
+import G78 from '../assets/G78.jpg';
+import G79 from '../assets/G79.jpg';
+import G80 from '../assets/G80.jpg';
+import G81 from '../assets/G81.jpg';
+import G82 from '../assets/G82.jpg';
+import G83 from '../assets/G83.jpg';
+import G84 from '../assets/G84.jpg';
+import G85 from '../assets/G85.jpg';
+import G86 from '../assets/G86.jpg';
+import G87 from '../assets/G87.jpg';
+import G88 from '../assets/G88.jpg';
+import G89 from '../assets/G89.jpg';
+import G90 from '../assets/G90.jpg';
+import G91 from '../assets/G91.jpg';
+import G92 from '../assets/G92.jpg';
+import G93 from '../assets/G93.jpg';
+import G94 from '../assets/G94.jpg';
+import G95 from '../assets/G95.jpg';
+import G96 from '../assets/G96.jpg';
+import G97 from '../assets/G97.jpg';
+import G98 from '../assets/G98.jpg';
+import G99 from '../assets/G99.jpg';
+import G100 from '../assets/G100.jpg';
+import G101 from '../assets/G101.jpg';
+import G102 from '../assets/G102.jpg';
+import G103 from '../assets/G103.jpg';
+import G104 from '../assets/G104.jpg';
+import G105 from '../assets/G105.jpg';
+import G106 from '../assets/G106.jpg';
+import G107 from '../assets/G107.jpg';
+import G108 from '../assets/G108.jpg';
+import G109 from '../assets/G109.jpg';
+import G110 from '../assets/G110.jpg';
+import G111 from '../assets/G111.jpg';
+import G112 from '../assets/G112.jpg';
+import G113 from '../assets/G113.jpg';
+import G114 from '../assets/G114.jpg';
+import G115 from '../assets/G115.jpg';
+import G116 from '../assets/G116.jpg';
+import G117 from '../assets/G117.jpg';
+import G118 from '../assets/G118.jpg';
+import G119 from '../assets/G119.jpg';
+import G120 from '../assets/G120.jpg';
+import G121 from '../assets/G121.jpg';
+import G122 from '../assets/G122.jpg';
+import G123 from '../assets/G123.jpg';
+import G124 from '../assets/G124.jpg';
+import G125 from '../assets/G125.jpg';
+import G126 from '../assets/G126.jpg';
+import G127 from '../assets/G127.jpg';
+import G128 from '../assets/G128.jpg';
+import G129 from '../assets/G129.jpg';
+import G130 from '../assets/G130.jpg';
+import G131 from '../assets/G131.jpg';
+import G132 from '../assets/G132.jpg';
+import G133 from '../assets/G133.jpg';
+import G134 from '../assets/G134.jpg';
+
 
 const AvinyaGallery = () => {
   const [selectedImage, setSelectedImage] = useState(null);
   const [gridSize, setGridSize] = useState('medium'); // small, medium, large
 
   // Map all images with their sources
-  const imageMap = [G1, G2, G3, G4, G5, G6, G7, G8, G9, G10, G11, G12, G13, G14, G15, G16, G17, G18, G19, G20, G21, G22, G23, G24, G25, G26, G27, G28, G29, G30, G31, G32, G33, G34, G35, G36, G37, G38, G39, G40, G41, G42, G43, G44, G45, G46, G47, G48, G49, G50, G51, G52, G53, G54, G55, G56, G57, G58, G59, G60, G61];
+  const imageMap = [
+  G1, G2, G3, G4, G5, G6, G7, G8, G9, G10,
+  G11, G12, G13, G14, G15, G16, G17, G18, G19, G20,
+  G21, G22, G23, G24, G25, G26, G27, G28, G29, G30,
+  G31, G32, G33, G34, G35, G36, G37, G38, G39, G40,
+  G41, G42, G43, G44, G45, G46, G47, G48, G49, G50,
+  G51, G52, G53, G54, G55, G56, G57, G58, G59, G60,
+  G61, G62, G63, G64, G65, G66, G67, G68, G69, G70,
+  G71, G72, G73, G74, G75, G76, G77, G78, G79, G80,
+  G81, G82, G83, G84, G85, G86, G87, G88, G89, G90,
+  G91, G92, G93, G94, G95, G96, G97, G98, G99, G100,
+  G101, G102, G103, G104, G105, G106, G107, G108, G109, G110,
+  G111, G112, G113, G114, G115, G116, G117, G118, G119, G120,
+  G121, G122, G123, G124, G125, G126, G127, G128, G129, G130,
+  G131, G132, G133, G134
+];
+
 
   const allImages = imageMap.map((src, i) => ({
     id: i + 1,
@@ -123,7 +213,7 @@ const AvinyaGallery = () => {
             Interior Design Gallery
           </h1>
           <p className="text-base sm:text-lg text-gray-700 max-w-2xl mx-auto">
-            Discover our complete collection of 62 beautifully designed interior spaces
+            Discover our complete collection of beautifully designed interior spaces
           </p>
         </div>
       </div>
