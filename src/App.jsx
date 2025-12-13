@@ -46,6 +46,7 @@ const App = () => {
     <div>
       <Header currentPage={currentPage} setCurrentPage={setCurrentPage} />
       <Hero />
+      
       <div ref={contentRef}>
         {renderPage()}
       </div>

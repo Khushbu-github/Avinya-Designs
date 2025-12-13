@@ -89,15 +89,15 @@ const AvinyaNavbar = ({ currentPage, setCurrentPage }) => {
           </div>
 
           {/* Mobile Menu Button */}
-          <button 
-            className="lg:hidden text-gray-800 p-2"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            style={{
-              filter: !isScrolled ? 'drop-shadow(2px 2px 4px rgba(0,0,0,0.3))' : 'none'
-            }}
-          >
-            {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+                 <button
+          className="text-gray-800 hover:text-[#64A064] transition-colors p-2"
+          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          style={{
+            filter: !isScrolled ? 'drop-shadow(2px 2px 4px rgba(0,0,0,0.3))' : 'none'
+          }}
+        >
+          {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+        </button>
         </div>
       </div>
 
