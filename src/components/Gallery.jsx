@@ -42,7 +42,7 @@ import G37 from '../assets/G37.jpg';
 import G38 from '../assets/G38.jpg';
 import G39 from '../assets/G39.jpg';
 import G40 from '../assets/G40.jpg';
-import G41 from '../assets/G41.jpg';
+
 import G42 from '../assets/G42.jpg';
 import G43 from '../assets/G43.jpg';
 import G44 from '../assets/G44.jpg';
@@ -84,7 +84,7 @@ import G79 from '../assets/G79.jpg';
 import G80 from '../assets/G80.jpg';
 import G81 from '../assets/G81.jpg';
 import G82 from '../assets/G82.jpg';
-import G83 from '../assets/G83.jpg';
+
 import G84 from '../assets/G84.jpg';
 import G85 from '../assets/G85.jpg';
 import G86 from '../assets/G86.jpg';
@@ -100,23 +100,19 @@ import G95 from '../assets/G95.jpg';
 import G96 from '../assets/G96.jpg';
 import G97 from '../assets/G97.jpg';
 import G98 from '../assets/G98.jpg';
-import G99 from '../assets/G99.jpg';
 import G100 from '../assets/G100.jpg';
 import G101 from '../assets/G101.jpg';
 import G102 from '../assets/G102.jpg';
 import G103 from '../assets/G103.jpg';
-import G104 from '../assets/G104.jpg';
-import G105 from '../assets/G105.jpg';
 import G106 from '../assets/G106.jpg';
 import G107 from '../assets/G107.jpg';
 import G108 from '../assets/G108.jpg';
 import G109 from '../assets/G109.jpg';
 import G110 from '../assets/G110.jpg';
 import G111 from '../assets/G111.jpg';
-import G112 from '../assets/G112.jpg';
+
 import G113 from '../assets/G113.jpg';
 import G114 from '../assets/G114.jpg';
-import G115 from '../assets/G115.jpg';
 import G116 from '../assets/G116.jpg';
 import G117 from '../assets/G117.jpg';
 import G118 from '../assets/G118.jpg';
@@ -147,15 +143,14 @@ const AvinyaGallery = () => {
   G1, G2, G3, G4, G5, G6, G7, G8, G9, G10,
   G11, G12, G13, G14, G15, G16, G17, G18, G19, G20,
   G21, G22, G23, G24, G25, G26, G27, G28, G29, G30,
-  G31, G32, G33, G34, G35, G36, G37, G38, G39, G40,
-  G41, G42, G43, G44, G45, G46, G47, G48, G49, G50,
+  G31, G32, G33, G34, G35, G36, G37, G38, G39, G40, G42, G43, G44, G45, G46, G47, G48, G49, G50,
   G51, G52, G53, G54, G55, G56, G57, G58, G59, G60,
   G61, G62, G63, G64, G65, G66, G67, G68, G69, G70,
   G71, G72, G73, G74, G75, G76, G77, G78, G79, G80,
-  G81, G82, G83, G84, G85, G86, G87, G88, G89, G90,
-  G91, G92, G93, G94, G95, G96, G97, G98, G99, G100,
-  G101, G102, G103, G104, G105, G106, G107, G108, G109, G110,
-  G111, G112, G113, G114, G115, G116, G117, G118, G119, G120,
+  G81, G82, G84, G85, G86, G87, G88, G89, G90,
+  G91, G92, G93, G94, G95, G96, G97, G98, G100,
+  G101, G102, G103, G106, G107, G108, G109, G110,
+  G111, G113, G114, G116, G117, G118, G119, G120,
   G121, G122, G123, G124, G125, G126, G127, G128, G129, G130,
   G131, G132, G133, G134
 ];
