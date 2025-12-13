@@ -15,7 +15,7 @@ const Home = () => {
     { label: "PREMIUM", subtitle: "Materials", filled: true },
     { label: "10 YEARS", subtitle: "Warranty", filled: false },
     { label: "COMPLETION", subtitle: "40 Working Days", filled: false },
-    { label: "PROJECTS", subtitle: "300 Per Month", filled: false },
+    { label: "PROJECTS", subtitle: "Multiple Per Month", filled: false },
     { label: "LIFELONG", subtitle: "Service Support", filled: false }
   ];
 
