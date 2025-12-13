@@ -35,94 +35,88 @@ const AvinyaNavbar = ({ currentPage, setCurrentPage }) => {
   };
 
   return (
-    <nav 
+    <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled 
-          ? 'bg-yellow-50/95 backdrop-blur-sm shadow-lg' 
-          : 'bg-transparent'
+        isScrolled ? 'bg-white/95 backdrop-blur-sm shadow-md' : 'bg-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="flex items-center h-16 sm:h-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center h-20">
           {/* Logo - Left */}
-          <div 
-            className="cursor-pointer flex-shrink-0"
+          <button
             onClick={() => handleNavClick('home')}
+            className="flex-shrink-0"
           >
-            <img 
-              src={logo} 
-              alt="Avinya Designs" 
-              className="h-12 sm:h-16 w-auto object-contain"
-            />
-          </div>
+            <img src={logo} alt="Avinya Designs Logo" className="h-12 w-auto" />
+          </button>
 
           {/* Center - Brand Name */}
-          <div className="hidden lg:flex flex-col justify-center flex-1 items-center">
-            <span className="text-[#D29632] text-2xl xl:text-3xl font-serif tracking-wider leading-tight">AVINYA</span>
-            <span className="text-[#64A064] text-sm font-sans tracking-widest -mt-1">DESIGNS</span>
+          <div className="hidden lg:block lg:absolute lg:left-1/2 lg:transform lg:-translate-x-1/2">
+            <h1 className="text-2xl font-bold text-[#64A064] tracking-wider">
+              AVINYA DESIGNS
+            </h1>
           </div>
 
           {/* Desktop Navigation - Right */}
-          <div className="hidden lg:flex items-center space-x-4 xl:space-x-6 flex-shrink-0">
+          <div className="hidden lg:flex items-center space-x-8 ml-auto">
             {navItems.map((item) => (
               <div key={item.id} className="relative">
                 <button
                   onClick={() => handleNavClick(item.id)}
-                  className={`text-sm font-medium tracking-wide transition-all duration-300 py-2
-                    ${currentPage === item.id
+                  className={`text-sm font-medium tracking-wide transition-all duration-300 py-2 ${
+                    currentPage === item.id
                       ? 'text-[#D29632]'
                       : 'text-gray-800 hover:text-[#64A064]'
-                    }`}
+                  }`}
                   style={{
                     textShadow: !isScrolled ? '2px 2px 4px rgba(0,0,0,0.8)' : 'none'
                   }}
                 >
                   {item.label}
                 </button>
-                
                 {/* Active indicator */}
                 {currentPage === item.id && (
-                  <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#D29632] rounded-full" />
+                  <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#D29632]" />
                 )}
               </div>
             ))}
           </div>
 
-          {/* Mobile Menu Button */}
-                 <button
-          className="text-gray-800 hover:text-[#64A064] transition-colors p-2"
-          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          style={{
-            filter: !isScrolled ? 'drop-shadow(2px 2px 4px rgba(0,0,0,0.3))' : 'none'
-          }}
-        >
-          {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
+          {/* Mobile Menu Button - Complete Right */}
+          <div className="lg:hidden ml-auto">
+            <button
+              className="text-gray-800 hover:text-[#64A064] transition-colors p-2"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              style={{
+                filter: !isScrolled ? 'drop-shadow(2px 2px 4px rgba(0,0,0,0.3))' : 'none'
+              }}
+            >
+              {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            </button>
+          </div>
         </div>
       </div>
 
       {/* Mobile Menu */}
-      <div 
-        className={`lg:hidden transition-all duration-300 ease-in-out overflow-hidden ${
-          isMobileMenuOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0'
+      <div
+        className={`lg:hidden overflow-hidden transition-all duration-300 ease-in-out ${
+          isMobileMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
         }`}
       >
-        <div className="bg-yellow-50/98 backdrop-blur-md border-t border-gray-200">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 space-y-1">
-            {navItems.map((item) => (
-              <button
-                key={item.id}
-                onClick={() => handleNavClick(item.id)}
-                className={`w-full text-left px-4 py-3 rounded-lg text-sm font-medium tracking-wide transition-all duration-200
-                  ${currentPage === item.id
-                    ? 'bg-[#D29632]/20 text-[#D29632] border-l-4 border-[#D29632]'
-                    : 'text-gray-800 hover:bg-gray-100 hover:text-[#64A064] border-l-4 border-transparent'
-                  }`}
-              >
-                {item.label}
-              </button>
-            ))}
-          </div>
+        <div className="px-4 py-4 bg-white/95 backdrop-blur-sm shadow-lg space-y-2">
+          {navItems.map((item) => (
+            <button
+              key={item.id}
+              onClick={() => handleNavClick(item.id)}
+              className={`w-full text-left px-4 py-3 rounded-lg text-sm font-medium tracking-wide transition-all duration-200 ${
+                currentPage === item.id
+                  ? 'bg-[#D29632]/20 text-[#D29632] border-l-4 border-[#D29632]'
+                  : 'text-gray-800 hover:bg-gray-100 hover:text-[#64A064] border-l-4 border-transparent'
+              }`}
+            >
+              {item.label}
+            </button>
+          ))}
         </div>
       </div>
     </nav>
