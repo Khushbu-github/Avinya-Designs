@@ -43,7 +43,7 @@ const Home = () => {
                     {stat.label}
                   </span>
                   {stat.value && (
-                    <span className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-800 group-hover:text-white transition-colors duration-300 mt-1">
+                    <span className="text-[10px] sm:text-xs md:text-sm text-gray-600 group-hover:text-white transition-colors duration-300 mt-1 text-center px-2">
                       {stat.value}
                     </span>
                   )}
