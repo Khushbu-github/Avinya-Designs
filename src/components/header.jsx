@@ -43,10 +43,10 @@ const AvinyaNavbar = ({ currentPage, setCurrentPage }) => {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="flex items-center justify-between h-16 sm:h-20">
-          {/* Logo */}
+        <div className="flex items-center h-16 sm:h-20">
+          {/* Logo - Left */}
           <div 
-            className="flex items-center gap-2 sm:gap-4 cursor-pointer"
+            className="cursor-pointer flex-shrink-0"
             onClick={() => handleNavClick('home')}
           >
             <img 
@@ -54,14 +54,16 @@ const AvinyaNavbar = ({ currentPage, setCurrentPage }) => {
               alt="Avinya Designs" 
               className="h-12 sm:h-16 w-auto object-contain"
             />
-            <div className="flex flex-col">
-              <span className="text-[#D29632] text-lg sm:text-2xl font-serif tracking-wider">AVINYA</span>
-              <span className="text-[#64A064] text-[10px] sm:text-xs font-sans tracking-widest">DESIGNS</span>
-            </div>
           </div>
 
-          {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center space-x-6 xl:space-x-8">
+          {/* Center - Brand Name */}
+          <div className="hidden lg:flex flex-col justify-center flex-1 items-center">
+            <span className="text-[#D29632] text-2xl xl:text-3xl font-serif tracking-wider leading-tight">AVINYA</span>
+            <span className="text-[#64A064] text-sm font-sans tracking-widest -mt-1">DESIGNS</span>
+          </div>
+
+          {/* Desktop Navigation - Right */}
+          <div className="hidden lg:flex items-center space-x-4 xl:space-x-6 flex-shrink-0">
             {navItems.map((item) => (
               <div key={item.id} className="relative">
                 <button
