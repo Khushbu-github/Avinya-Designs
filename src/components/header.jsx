@@ -38,7 +38,7 @@ const AvinyaNavbar = ({ currentPage, setCurrentPage }) => {
     <nav 
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled 
-          ? 'bg-black/80 backdrop-blur-sm shadow-lg' 
+          ? 'bg-yellow-50/95 backdrop-blur-sm shadow-lg' 
           : 'bg-transparent'
       }`}
     >
@@ -71,7 +71,7 @@ const AvinyaNavbar = ({ currentPage, setCurrentPage }) => {
                   className={`text-sm font-medium tracking-wide transition-all duration-300 py-2
                     ${currentPage === item.id
                       ? 'text-[#D29632]'
-                      : 'text-white hover:text-[#64A064]'
+                      : 'text-gray-800 hover:text-[#64A064]'
                     }`}
                   style={{
                     textShadow: !isScrolled ? '2px 2px 4px rgba(0,0,0,0.8)' : 'none'
@@ -90,10 +90,10 @@ const AvinyaNavbar = ({ currentPage, setCurrentPage }) => {
 
           {/* Mobile Menu Button */}
           <button 
-            className="lg:hidden text-white p-2"
+            className="lg:hidden text-gray-800 p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             style={{
-              filter: !isScrolled ? 'drop-shadow(2px 2px 4px rgba(0,0,0,0.8))' : 'none'
+              filter: !isScrolled ? 'drop-shadow(2px 2px 4px rgba(0,0,0,0.3))' : 'none'
             }}
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -107,7 +107,7 @@ const AvinyaNavbar = ({ currentPage, setCurrentPage }) => {
           isMobileMenuOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0'
         }`}
       >
-        <div className="bg-black/95 backdrop-blur-md border-t border-white/10">
+        <div className="bg-yellow-50/98 backdrop-blur-md border-t border-gray-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 space-y-1">
             {navItems.map((item) => (
               <button
@@ -116,7 +116,7 @@ const AvinyaNavbar = ({ currentPage, setCurrentPage }) => {
                 className={`w-full text-left px-4 py-3 rounded-lg text-sm font-medium tracking-wide transition-all duration-200
                   ${currentPage === item.id
                     ? 'bg-[#D29632]/20 text-[#D29632] border-l-4 border-[#D29632]'
-                    : 'text-white hover:bg-white/5 hover:text-[#64A064] border-l-4 border-transparent'
+                    : 'text-gray-800 hover:bg-gray-100 hover:text-[#64A064] border-l-4 border-transparent'
                   }`}
               >
                 {item.label}

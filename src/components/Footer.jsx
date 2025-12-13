@@ -3,7 +3,7 @@ import Logo from '../assets/logo.png';
 
 const Footer = () => {
   return (
-    <footer className="bg-black py-8 sm:py-10 md:py-12 px-4 sm:px-6 md:px-8 lg:px-12 xl:px-20 border-t border-gray-800">
+    <footer className="bg-gray-100 py-8 sm:py-10 md:py-12 px-4 sm:px-6 md:px-8 lg:px-12 xl:px-20 border-t border-gray-300">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-12">
           {/* Left - Brand */}
@@ -15,7 +15,7 @@ const Footer = () => {
                 className="w-28 h-auto sm:w-32 md:w-36 lg:w-40"
               />
             </div>
-            <p className="text-gray-300 text-xs sm:text-sm leading-relaxed">
+            <p className="text-gray-600 text-xs sm:text-sm leading-relaxed">
               At Avinya Designs, we believe a home should be more than just walls and furniture.
             </p>
             {/* Social Icons */}
@@ -48,13 +48,13 @@ const Footer = () => {
             <h3 className="text-lg sm:text-xl font-bold text-[#64A064]">Our Services</h3>
             <ul className="space-y-2">
               <li>
-                <a href="#" className="text-gray-300 text-xs sm:text-sm hover:text-[#D29632] transition-colors duration-300">Interior Design</a>
+                <a href="#" className="text-gray-600 text-xs sm:text-sm hover:text-[#D29632] transition-colors duration-300">Interior Design</a>
               </li>
               <li>
-                <a href="#" className="text-gray-300 text-xs sm:text-sm hover:text-[#D29632] transition-colors duration-300">Wood Works</a>
+                <a href="#" className="text-gray-600 text-xs sm:text-sm hover:text-[#D29632] transition-colors duration-300">Wood Works</a>
               </li>
               <li>
-                <a href="#" className="text-gray-300 text-xs sm:text-sm hover:text-[#D29632] transition-colors duration-300">Modular Solutions</a>
+                <a href="#" className="text-gray-600 text-xs sm:text-sm hover:text-[#D29632] transition-colors duration-300">Modular Solutions</a>
               </li>
             </ul>
           </div>
@@ -67,28 +67,28 @@ const Footer = () => {
                 <svg className="w-4 h-4 sm:w-5 sm:h-5 text-[#64A064] mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>
-                <span className="text-white text-xs sm:text-sm">+91 99001 92790</span>
+                <span className="text-gray-700 text-xs sm:text-sm">+91 99001 92790</span>
               </div>
               <div className="flex items-start gap-2 sm:gap-3">
                 <svg className="w-4 h-4 sm:w-5 sm:h-5 text-[#64A064] mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
-                <span className="text-white text-xs sm:text-sm break-all">contact@avinyadesigns.co.in</span>
+                <span className="text-gray-700 text-xs sm:text-sm break-all">contact@avinyadesigns.co.in</span>
               </div>
               <div className="flex items-start gap-2 sm:gap-3">
                 <svg className="w-4 h-4 sm:w-5 sm:h-5 text-[#64A064] mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                 </svg>
-                <span className="text-white text-xs sm:text-sm leading-relaxed">#27, Subhash Chandra Bose, Bendrenagar, BSK 2nd Stage, Bengaluru, Karnataka 560070</span>
+                <span className="text-gray-700 text-xs sm:text-sm leading-relaxed">#27, Subhash Chandra Bose, Bendrenagar, BSK 2nd Stage, Bengaluru, Karnataka 560070</span>
               </div>
             </div>
           </div>
         </div>
 
         {/* Copyright */}
-        <div className="mt-6 sm:mt-8 pt-4 sm:pt-6 border-t border-gray-800 text-center">
-          <p className="text-gray-600 text-xs sm:text-sm">Copyright @ 2025 Khushbu ajdigitals Avinya Designs. All rights reserved.</p>
+        <div className="mt-6 sm:mt-8 pt-4 sm:pt-6 border-t border-gray-300 text-center">
+          <p className="text-gray-500 text-xs sm:text-sm">Copyright @ 2025 Khushbu ajdigitals Avinya Designs. All rights reserved.</p>
         </div>
       </div>
       

@@ -116,21 +116,21 @@ const Blogs = () => {
   const [hoveredPost, setHoveredPost] = useState(null);
 
   return (
-    <div className="min-h-screen bg-black">
+    <div className="min-h-screen bg-yellow-50">
       {/* Hero Section */}
       <section className="relative h-[50vh] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-b from-black/70 to-black z-10" />
+        <div className="absolute inset-0 bg-gradient-to-b from-yellow-50/70 to-yellow-50 z-10" />
         <img 
           src={Interiors1} 
           alt="Our Blogs" 
           className="absolute inset-0 w-full h-full object-cover opacity-40"
         />
         <div className="relative z-20 text-center px-4">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-light tracking-widest text-white mb-4 uppercase">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-light tracking-widest text-gray-800 mb-4 uppercase">
             Our Blogs
           </h1>
           <div className="w-24 h-1 bg-[#D29632] mx-auto"></div>
-          <p className="text-gray-300 text-lg mt-6 max-w-2xl mx-auto">
+          <p className="text-gray-700 text-lg mt-6 max-w-2xl mx-auto">
             Insights, inspiration, and expert advice on interior design
           </p>
         </div>
@@ -151,7 +151,7 @@ const Blogs = () => {
                   placeholder="Search articles..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full bg-black/50 border-2 border-gray-700 rounded-lg pl-12 pr-4 py-3 text-white placeholder-gray-500 focus:border-[#64A064] focus:outline-none transition-colors"
+                  className="w-full bg-white border-2 border-gray-300 rounded-lg pl-12 pr-4 py-3 text-gray-800 placeholder-gray-400 focus:border-[#64A064] focus:outline-none transition-colors"
                 />
               </div>
             </div>
@@ -165,7 +165,7 @@ const Blogs = () => {
                   className={`px-6 py-2 rounded-full font-medium transition-all duration-300 ${
                     selectedCategory === category
                       ? 'bg-[#64A064] text-white shadow-lg shadow-[#64A064]/50'
-                      : 'bg-gray-800 text-gray-300 hover:bg-gray-700 hover:text-white'
+                      : 'bg-gray-200 text-gray-700 hover:bg-gray-300 hover:text-gray-900'
                   }`}
                 >
                   {category}
@@ -177,7 +177,7 @@ const Blogs = () => {
           {/* Featured Post */}
           {selectedCategory === 'All' && searchQuery === '' && (
             <div className="mb-16">
-              <h2 className="text-3xl font-semibold text-white mb-8 tracking-wide">
+              <h2 className="text-3xl font-semibold text-gray-800 mb-8 tracking-wide">
                 Featured Article
               </h2>
               <div 
@@ -199,16 +199,16 @@ const Blogs = () => {
                     <span className="bg-[#D29632] text-white px-3 py-1 rounded-full text-xs font-semibold">
                       {blogPosts[0].category}
                     </span>
-                    <span className="text-gray-400 text-sm">{blogPosts[0].readTime}</span>
+                    <span className="text-gray-600 text-sm">{blogPosts[0].readTime}</span>
                   </div>
-                  <h3 className="text-3xl font-semibold text-white mb-4 group-hover:text-[#64A064] transition-colors">
+                  <h3 className="text-3xl font-semibold text-gray-800 mb-4 group-hover:text-[#64A064] transition-colors">
                     {blogPosts[0].title}
                   </h3>
-                  <p className="text-gray-300 mb-6 leading-relaxed">
+                  <p className="text-gray-700 mb-6 leading-relaxed">
                     {blogPosts[0].excerpt}
                   </p>
                   <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-4 text-sm text-gray-400">
+                    <div className="flex items-center gap-4 text-sm text-gray-600">
                       <div className="flex items-center gap-2">
                         <User className="w-4 h-4" />
                         <span>{blogPosts[0].author}</span>
@@ -230,20 +230,20 @@ const Blogs = () => {
 
           {/* Blog Grid */}
           <div>
-            <h2 className="text-3xl font-semibold text-white mb-8 tracking-wide">
+            <h2 className="text-3xl font-semibold text-gray-800 mb-8 tracking-wide">
               {selectedCategory === 'All' ? 'Latest Articles' : `${selectedCategory} Articles`}
             </h2>
             
             {filteredPosts.length === 0 ? (
               <div className="text-center py-16">
-                <p className="text-gray-400 text-lg">No articles found matching your criteria.</p>
+                <p className="text-gray-600 text-lg">No articles found matching your criteria.</p>
               </div>
             ) : (
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {filteredPosts.map((post) => (
                   <article
                     key={post.id}
-                    className="bg-gradient-to-br from-black via-[#64A064]/5 to-transparent rounded-xl overflow-hidden border-2 border-gray-800 hover:border-[#64A064] transition-all duration-300 group cursor-pointer"
+                    className="bg-gradient-to-br from-white via-[#64A064]/5 to-transparent rounded-xl overflow-hidden border-2 border-gray-300 hover:border-[#64A064] transition-all duration-300 group cursor-pointer"
                     onMouseEnter={() => setHoveredPost(post.id)}
                     onMouseLeave={() => setHoveredPost(null)}
                   >
@@ -263,7 +263,7 @@ const Blogs = () => {
                     </div>
                     
                     <div className="p-6">
-                      <div className="flex items-center gap-3 mb-3 text-xs text-gray-400">
+                      <div className="flex items-center gap-3 mb-3 text-xs text-gray-600">
                         <div className="flex items-center gap-1">
                           <Calendar className="w-3 h-3" />
                           <span>{post.date}</span>
@@ -272,15 +272,15 @@ const Blogs = () => {
                         <span>{post.readTime}</span>
                       </div>
                       
-                      <h3 className="text-xl font-semibold text-white mb-3 group-hover:text-[#64A064] transition-colors line-clamp-2">
+                      <h3 className="text-xl font-semibold text-gray-800 mb-3 group-hover:text-[#64A064] transition-colors line-clamp-2">
                         {post.title}
                       </h3>
                       
-                      <p className="text-gray-400 text-sm mb-4 line-clamp-3">
+                      <p className="text-gray-600 text-sm mb-4 line-clamp-3">
                         {post.excerpt}
                       </p>
                       
-                      <div className="flex items-center justify-between pt-4 border-t border-gray-800">
+                      <div className="flex items-center justify-between pt-4 border-t border-gray-300">
                         <div className="flex items-center gap-2 text-xs text-gray-500">
                           <User className="w-3 h-3" />
                           <span>{post.author}</span>
@@ -300,31 +300,31 @@ const Blogs = () => {
 
           {/* Topics Section */}
           <div className="mt-16">
-            <h3 className="text-2xl font-semibold text-white mb-6 text-center">
+            <h3 className="text-2xl font-semibold text-gray-800 mb-6 text-center">
               Popular Topics
             </h3>
             <div className="flex flex-wrap justify-center gap-3">
-              <span className="bg-gray-800 text-gray-300 px-4 py-2 rounded-lg text-sm hover:bg-[#64A064] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
+              <span className="bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm hover:bg-[#64A064] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
                 <Tag className="w-4 h-4" />
                 Modular Kitchen
               </span>
-              <span className="bg-gray-800 text-gray-300 px-4 py-2 rounded-lg text-sm hover:bg-[#64A064] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
+              <span className="bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm hover:bg-[#64A064] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
                 <Tag className="w-4 h-4" />
                 Wardrobe Design
               </span>
-              <span className="bg-gray-800 text-gray-300 px-4 py-2 rounded-lg text-sm hover:bg-[#64A064] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
+              <span className="bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm hover:bg-[#64A064] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
                 <Tag className="w-4 h-4" />
                 Interior Trends
               </span>
-              <span className="bg-gray-800 text-gray-300 px-4 py-2 rounded-lg text-sm hover:bg-[#64A064] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
+              <span className="bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm hover:bg-[#64A064] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
                 <Tag className="w-4 h-4" />
                 Space Planning
               </span>
-              <span className="bg-gray-800 text-gray-300 px-4 py-2 rounded-lg text-sm hover:bg-[#64A064] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
+              <span className="bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm hover:bg-[#64A064] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
                 <Tag className="w-4 h-4" />
                 Custom Furniture
               </span>
-              <span className="bg-gray-800 text-gray-300 px-4 py-2 rounded-lg text-sm hover:bg-[#64A064] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
+              <span className="bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm hover:bg-[#64A064] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
                 <Tag className="w-4 h-4" />
                 Color Schemes
               </span>

@@ -114,15 +114,15 @@ const AvinyaGallery = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-900 via-black to-gray-900 text-white">
+    <div className="min-h-screen bg-yellow-50 text-gray-800">
       {/* Header */}
-      <div className="relative overflow-hidden bg-gradient-to-r from-black via-gray-900 to-black border-b border-gray-800">
+      <div className="relative overflow-hidden bg-gradient-to-r from-yellow-50 via-white to-yellow-50 border-b border-gray-300">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(210,150,50,0.1),transparent_50%)]"></div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 text-center">
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4 bg-gradient-to-r from-[#D29632] via-[#F4D03F] to-[#D29632] bg-clip-text text-transparent">
             Interior Design Gallery
           </h1>
-          <p className="text-base sm:text-lg text-gray-400 max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg text-gray-700 max-w-2xl mx-auto">
             Discover our complete collection of 62 beautifully designed interior spaces
           </p>
         </div>
@@ -131,14 +131,14 @@ const AvinyaGallery = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-12">
         {/* Grid Size Controls */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6 sm:mb-8">
-          <div className="flex items-center gap-3 bg-white/5 rounded-lg p-2 border border-gray-800">
-            <span className="text-sm text-gray-400 px-2">Grid Size:</span>
+          <div className="flex items-center gap-3 bg-white rounded-lg p-2 border border-gray-300">
+            <span className="text-sm text-gray-600 px-2">Grid Size:</span>
             <button
               onClick={() => setGridSize('small')}
               className={`p-2 rounded transition-all duration-200 ${
                 gridSize === 'small'
                   ? 'bg-[#D29632] text-black'
-                  : 'text-gray-400 hover:text-white hover:bg-white/10'
+                  : 'text-gray-700 hover:text-gray-800 hover:bg-gray-200'
               }`}
               title="2 per row"
             >
@@ -154,7 +154,7 @@ const AvinyaGallery = () => {
               className={`p-2 rounded transition-all duration-200 ${
                 gridSize === 'medium'
                   ? 'bg-[#D29632] text-black'
-                  : 'text-gray-400 hover:text-white hover:bg-white/10'
+                  : 'text-gray-700 hover:text-gray-800 hover:bg-gray-200'
               }`}
               title="3 per row"
             >
@@ -172,7 +172,7 @@ const AvinyaGallery = () => {
               className={`p-2 rounded transition-all duration-200 ${
                 gridSize === 'large'
                   ? 'bg-[#D29632] text-black'
-                  : 'text-gray-400 hover:text-white hover:bg-white/10'
+                  : 'text-gray-700 hover:text-gray-800 hover:bg-gray-200'
               }`}
               title="4 per row"
             >
@@ -188,7 +188,7 @@ const AvinyaGallery = () => {
               </div>
             </button>
           </div>
-          <div className="text-sm text-gray-400 bg-white/5 px-4 py-2 rounded-lg border border-gray-800">
+          <div className="text-sm text-gray-600 bg-white px-4 py-2 rounded-lg border border-gray-300">
             <span className="text-[#D29632] font-semibold">{allImages.length}</span> Images
           </div>
         </div>
@@ -199,7 +199,7 @@ const AvinyaGallery = () => {
             <div
               key={image.id}
               onClick={() => handleImageClick(image)}
-              className={`group relative aspect-[4/3] overflow-hidden rounded-lg cursor-pointer shadow-xl bg-black border border-gray-800 hover:shadow-2xl hover:shadow-[#D29632]/30 transition-all duration-300 hover:scale-[1.02] hover:border-[#D29632] ${getGridColumns(index, gridSize)}`}
+              className={`group relative aspect-[4/3] overflow-hidden rounded-lg cursor-pointer shadow-xl bg-white border border-gray-300 hover:shadow-2xl hover:shadow-[#D29632]/30 transition-all duration-300 hover:scale-[1.02] hover:border-[#D29632] ${getGridColumns(index, gridSize)}`}
             >
               {/* Actual Image */}
               <img
