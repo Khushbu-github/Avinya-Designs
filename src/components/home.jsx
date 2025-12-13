@@ -11,7 +11,7 @@ const Home = () => {
   const [hoveredRoom, setHoveredRoom] = useState(null);
 
   const stats = [
-    { label: "SINCE", value: "2004", filled: false },
+    { label: "SINCE", value: "2010", filled: false },
     { label: "PREMIUM", subtitle: "Materials", filled: true },
     { label: "10 YEARS", subtitle: "Warranty", filled: false },
     { label: "COMPLETION", subtitle: "40 Working Days", filled: false },
