@@ -27,7 +27,7 @@ const AvinyaNavbar = ({ currentPage, setCurrentPage }) => {
           {/* Logo - Left */}
           <button
             onClick={() => handleNavClick('home')}
-            className="flex-shrink-0 bg-white rounded-lg shadow-md px-4 py-2 hover:shadow-lg transition-shadow duration-300"
+            className="flex-shrink-0   px-4 py-2 hover:shadow-lg transition-shadow duration-300"
           >
             <img src={logo} alt="Avinya Designs Logo" className="h-16 w-auto" />
           </button>
