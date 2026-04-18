@@ -8,7 +8,7 @@ const Locations = () => {
   const location = {
     name: "Avinya Designs - Banashankari",
     address: "#27, Subhash Chandra Bose Rd, Banashankari Stage II, Bendre Nagar, Bengaluru, Karnataka 560070",
-    phone: "+91 98765 43210",
+    phone: "+91 99001 92790",
     email: "contact@avinyadesigns.com",
     hours: "Mon - Sat: 10:00 AM - 7:00 PM",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=27+Subhash+Chandra+Bose+Rd+Banashankari+Stage+II+Bendre+Nagar+Bengaluru+Karnataka+560070",
